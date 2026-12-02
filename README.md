@@ -1,3 +1,5 @@
+![Teal profile banner for Embedded Linux, systems, and networking](assets/profile-banner.svg)
+
 # Hi, I'm Nyongesa Mutua
 
 I'm a final-year engineering student exploring embedded systems, Linux, networking, and AI on local systems.
